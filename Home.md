@@ -12,4 +12,4 @@ Let's get started. Make sure you have flashed and configured the SD card with th
 
 ### 1. Install `flutter-pi`
 
-Follow [the installation instructions in `flutter-pi`'s project README](https://github.com/ardera/flutter-pi#-building-flutter-pi-on-the-raspberry-pi) to install the utility onto your target device.
+Follow [the installation instructions in `flutter-pi`'s project README](https://github.com/ardera/flutter-pi#-building-flutter-pi-on-the-raspberry-pi) to install the utility on your Raspberry Pi.
