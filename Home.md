@@ -10,6 +10,6 @@ Let's get started. Make sure you have flashed and configured the SD card with th
 
 **Important: Using Flutter directly on the Pi will not work as there is no Flutter build for Linux on `arm64`. Use `flutterpi_tool`!**
 
-### 1. Install `flutter-pi` onto your Pi
+### 1. Install `flutter-pi`
 
 Follow [the installation instructions in `flutter-pi`'s project README](https://github.com/ardera/flutter-pi#-building-flutter-pi-on-the-raspberry-pi) to install the utility onto your target device.
