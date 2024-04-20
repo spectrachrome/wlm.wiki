@@ -26,4 +26,4 @@ sudo flutter-pi --release /home/n1c3/wlm_assets/wlm_assets/flutter_assets/
 
 ### Configure autostart
 
-Lorem ipsum dolor sit amet
+Add the line from the previous snippet to your `.bashrc` directly or create a shell script `start_wlm.sh` containg this line. In the second case, simply put `./start_wlm` into your `.bashrc`.
