@@ -24,6 +24,6 @@ The following command executes the deployed application assets folder:
 sudo flutter-pi --release /home/n1c3/wlm_assets/wlm_assets/flutter_assets/
 ```
 
-### Configuring autostart
+### Configure autostart
 
 Lorem ipsum dolor sit amet
