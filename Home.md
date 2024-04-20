@@ -12,14 +12,4 @@ Let's get started. Make sure you have flashed and configured the SD card with th
 
 ### 1. Install `flutter-pi` onto your Pi
 
-On your target device, install `cmake`, graphics, system libraries and fonts:
-
-```
-sudo apt install cmake libgl1-mesa-dev libgles2-mesa-dev libegl1-mesa-dev libdrm-dev libgbm-dev ttf-mscorefonts-installer fontconfig libsystemd-dev libinput-dev libudev-dev  libxkbcommon-dev
-```
-
-Then, update the font cache:
-
-```
-sudo fc-cache -f -v
-```
+Follow [the installation instructions in `flutter-pi`'s project README](https://github.com/ardera/flutter-pi#-building-flutter-pi-on-the-raspberry-pi) to install the utility onto your target device.
