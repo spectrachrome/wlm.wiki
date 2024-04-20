@@ -1,3 +1,3 @@
 Hi there! 👋
 
-This wiki documents the process of deploying the `wlm` app onto a Raspberry Pi Zero.
+This wiki documents the process of deploying `wlm` to a Raspberry Pi Zero.
