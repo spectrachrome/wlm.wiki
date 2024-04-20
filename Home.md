@@ -8,10 +8,9 @@ This wiki documents the process of deploying `wlm` to a Raspberry Pi Zero.
 
 Let's get started. Make sure you have flashed and configured the SD card with the Raspbian OS and settings you want to use.
 
-### 1. Install `flutter-pi` onto your Pi
+**Important: Using Flutter directly on the Pi will not work as there is no Flutter build for Linux on `arm64`. Use `flutterpi_tool`!**
 
-**Important: Using Flutter directly will not work as there is no Flutter build for Linux on `arm64`.
-Use `flutterpi_tool`!**
+### 1. Install `flutter-pi` onto your Pi
 
 On your target device, install `cmake`, graphics, system libraries and fonts:
 
